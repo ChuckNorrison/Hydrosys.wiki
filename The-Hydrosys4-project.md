@@ -1,6 +1,3 @@
-
-# The Hydrosys4 project
-
 The Hydrosys4 is an open source project which aims to provide automation tools for gardeners and farmers. It is specifically designed for irrigation and greenhouse automation. The system is based on the very popular and inexpensive raspberry PI computer board, (PI4, Pi3 or Pi0W).
 
 The project started as an irrigation system, then the it evolved to include many features relevant to automation and remote connection. Lately it has been optimized to automatically control mini-greenhouse environment, effectively becoming a quite complete control system for growers. Now the system is widely used with an active community and a forum: https://hydrosys4.wixsite.com/hydrosys4forum
